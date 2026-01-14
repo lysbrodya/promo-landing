@@ -1,0 +1,68 @@
+.hero {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  background-image: url(../images/baner.png);
+
+  @media screen and (min-width: 400px) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-image: url(../images/baner400.jpg);
+  }
+  @media screen and (min-width: 768px) {
+    padding-top: 118px;
+    padding-bottom: 118px;
+    background-image: url(../images/baner768.jpg);
+  }
+  @media screen and (min-width: 1200px) {
+    padding-top: 200px;
+    padding-bottom: 200px;
+    background-image: url(../images/baner1200.jpg);
+  }
+
+  div {
+    max-width: 696px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    h2 {
+      margin-bottom: 30px;
+      color: $accent;
+      font-weight: 900;
+      font-size: 24px;
+      line-height: 1.62;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      @media screen and (min-width: 1200px) {
+        font-size: 44px;
+        line-height: 1.36;
+      }
+    }
+    button {
+      width: 50%;
+      height: 25%;
+      font-size: 20px;
+      font-weight: 500;
+      color: $text;
+      padding: 6px 16px;
+      border-radius: 10px;
+      background-color: $accent;
+      box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.15),
+        0 1.5px 4px 0 rgba(0, 0, 0, 0.1);
+      &:hover {
+        width: 60%;
+        font-size: 30px;
+        background-color: darken($accent, 10%);
+        color: #fff;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+    }
+  }
+}

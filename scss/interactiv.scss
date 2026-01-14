@@ -1,0 +1,39 @@
+.overlink {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  height: 150px;
+  width: 150px;
+}
+
+.interactiv {
+  position: absolute;
+  min-width: 220px;
+  background: rgba(12, 14, 17, 0.95);
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  width: 200px;
+  opacity: 0;
+  transform: translateY(-100%);
+  pointer-events: none;
+  transition: transform 220ms cubic-bezier(0.4, 0, 0.2, 1), opacity 220ms ease;
+  z-index: 1000;
+}
+@media screen and (min-width: 768px) {
+  .overlink:hover .interactiv,
+  .overlink:focus-within .interactiv,
+  .overlink.open .interactiv {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+    transition-delay: 0s;
+  }
+}
+@media screen and (max-width: 767px) {
+  .interactiv {
+    display: none;
+  }
+}

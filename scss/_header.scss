@@ -1,0 +1,26 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: $main-color;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  max-width: 1200px;
+
+  @media screen and (max-width: 768px) {
+    // padding-top: 10px;
+    // padding-bottom: 10px;
+  }
+  @media screen and (min-width: 767px) {
+    // padding-top: 20px;
+    // padding-bottom: 20px;
+  }
+}
+.logo {
+  //   margin-right: auto;
+  img {
+    max-width: 150px;
+    height: auto;
+  }
+}

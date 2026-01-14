@@ -1,0 +1,87 @@
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+  background: #747272;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form input,
+form button {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+}
+form button {
+  background-color: $accent;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.modal-bonus {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+}
+
+.bonus-content {
+  //   background: #747272;
+  margin: 10% auto;
+  padding: 20px 24px;
+  border-radius: 10px;
+  width: min(500px, 90%);
+  position: relative;
+  text-align: center;
+}
+
+.close {
+  position: absolute;
+  right: 12px;
+  top: 8px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* деньги */
+.money {
+  position: fixed;
+  top: -60px;
+  z-index: 1100; /* поверх модалки */
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
